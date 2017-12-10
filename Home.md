@@ -6,6 +6,10 @@ An android application for notifying programmers about new commits in their proj
 
 Make YOUR life better.
 
+## Installation
+
+Download and install on of the version in one of the release branch or `git clone` a project and build in AndroidStudio.
+
 ## System requirements
 
 Android 5.0 or higher.
