@@ -18,6 +18,3 @@ Android 5.0 or higher.
 
 ## Dependencies
 
-# System features
-
-## System feature: N
