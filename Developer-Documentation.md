@@ -23,6 +23,7 @@ Eeach interface have to be documented and each method of each interface have to 
 interface SomeInterface {
     /**
      * Description
+     * 
      * @param arg description
      * @return description
      */
