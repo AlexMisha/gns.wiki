@@ -36,8 +36,27 @@ General rule - writing **testable** code.
 
 ### Project organization
 
-gns - main module.
-![Project structure](https://drive.google.com/open?id=13DlDfSXkEAjXcY2nW-mkrj75JXOVB7R2)
+**gns** - main module.
+[[/images/project-structure/Package Structure Diagram.png]]
+
+### Branches organization
+
+**master** - stable brunch production <br />
+**testing** - branch for merge with master after testing unstable brunch <br />
+**bug/issue{ticket num}** - fixing bug branch <br />
+**task/issue{ticket num}** - developing specified task <br />
+**release-{release version}** - release branch
+
+### Merge rules
+
+**bug|task/issue{ticket num}** -> **bug|task/issue{parent ticket num}** <br />
+**bug|task/issue{parent ticket num}** -> **testing** <br />
+**testing** -> **master** <br />
+**master** -> **release**
+
+### Commit signature
+
+task{ticket num}: {description or link to comment in ticket}
 
 # General architecture
 
