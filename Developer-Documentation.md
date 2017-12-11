@@ -60,6 +60,8 @@ bug|task{ticket num}: {description or link to comment in ticket}
 
 # General architecture
 
+[[/images/project-structure/gnsGeneral.png]]
+
 # Database
 
 # Communicating with git services
