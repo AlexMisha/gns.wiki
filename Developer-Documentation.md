@@ -56,7 +56,7 @@ General rule - writing **testable** code.
 
 ### Commit signature
 
-task{ticket num}: {description or link to comment in ticket}
+bug|task{ticket num}: {description or link to comment in ticket}
 
 # General architecture
 
