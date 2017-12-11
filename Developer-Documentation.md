@@ -32,6 +32,13 @@ interface SomeInterface {
 ```
 General rule - writing **testable** code.
 
+## Repository
+
+### Project organization
+
+gns - main module.
+![Project structure](https://drive.google.com/open?id=13DlDfSXkEAjXcY2nW-mkrj75JXOVB7R2)
+
 # General architecture
 
 # Database
