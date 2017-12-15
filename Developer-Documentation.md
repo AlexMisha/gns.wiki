@@ -68,12 +68,16 @@ Geneal database schema
 
 [[/images/project-structure/Database.png]]
 
+Each entity and repository have to be covered by unit-tests
+
 ## DAO
 
 For DAO logic developer should use [Repository pattern](https://msdn.microsoft.com/en-us/library/ff649690.aspx) <br />
 ORM-framework for working with [SQLite](https://www.sqlite.org/) - [Room](https://developer.android.com/topic/libraries/architecture/room.html) <br />
 
 Minimal interface for each repository should include [all methods of Spring's CrudRepository](https://docs.spring.io/spring-data/commons/docs/current/api/org/springframework/data/repository/CrudRepository.html)
+
+Use [Dagger 2](https://github.com/google/dagger) for repository injection
 
 # Communicating with git services
 
