@@ -79,6 +79,8 @@ Minimal interface for each repository should include [all methods of Spring's Cr
 
 Use [Dagger 2](https://github.com/google/dagger) for repository injection
 
+# Authentication
+
 # Communicating with git services
 
 # Notification
