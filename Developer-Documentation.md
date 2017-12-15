@@ -64,7 +64,14 @@ bug|task{ticket num}: {description or link to comment in ticket}
 
 # Database
 
+Geneal database schema
+
 [[/images/project-structure/Database.png]]
+
+## DAO
+
+For DAO developer should use [Repository pattern](https://msdn.microsoft.com/en-us/library/ff649690.aspx).
+ORM-framework for working with [SQLite](https://www.sqlite.org/) - [Room](https://developer.android.com/topic/libraries/architecture/room.html)
 
 # Communicating with git services
 
