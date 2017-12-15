@@ -64,7 +64,7 @@ bug|task{ticket num}: {description or link to comment in ticket}
 
 # Database
 
-Geneal database schema
+General database schema
 
 [[/images/project-structure/Database.png]]
 
