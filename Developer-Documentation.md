@@ -64,6 +64,8 @@ bug|task{ticket num}: {description or link to comment in ticket}
 
 # Database
 
+[[/images/project-structure/Database.png]]
+
 # Communicating with git services
 
 # Notification
