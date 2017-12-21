@@ -33,5 +33,6 @@ Android 5.0 or higher.
 <tr> <td> Dagger </td> <td> 2.13 </td> </tr>
 <tr> <td> Glide </td> <td> 4.4.0 </td> </tr>
 <tr> <td> Apollo </td> <td> 0.4.3 </td> </tr>
+<tr> <td> Icepick </td> <td> 3.2.0 </td> </tr>
 </tbody>
 </table>
