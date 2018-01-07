@@ -41,8 +41,8 @@ General rule - writing **testable** code.
 
 ### Branches organization
 
-**master** - stable brunch production <br />
-**testing** - branch for merge with master after testing unstable brunch <br />
+**master** - stable branch production <br />
+**testing** - branch for merge with master after testing unstable branch <br />
 **bug/issue{ticket num}** - fixing bug branch <br />
 **task/issue{ticket num}** - developing specified task <br />
 **release-{release version}** - release branch
