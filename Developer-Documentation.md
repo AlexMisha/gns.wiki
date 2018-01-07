@@ -12,7 +12,7 @@ Every class have to contain author and since credentials.
  */
 class SomeClass
 ```
-Eeach interface have to be documented and each method of each interface have to be documented like follows:
+Eeach interface have to be documented and each method of each interface have to be documented like follows (except inherited interfaces):
 ```kotlin
 /**
  * @author shepard
