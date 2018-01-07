@@ -37,7 +37,7 @@ General rule - writing **testable** code.
 ### Project organization
 
 **gns** - main module.
-[[/images/project-structure/Package Structure Diagram.png]]
+[[/images/project-structure/packages.png]]
 
 ### Branches organization
 
