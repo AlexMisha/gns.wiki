@@ -84,6 +84,13 @@ Use [Dagger 2](https://github.com/google/dagger) for repository injection
 
 # Communicating with git services
 
+Three interfaces without any concretization:
+* ProjectApi
+* BranchApi
+* CommitApi
+
+Api of concrete git services have to extend those interfaces.
+
 # Notification
 
 # User Interface
