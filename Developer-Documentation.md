@@ -91,6 +91,13 @@ Three interfaces without any concretization:
 
 Api of concrete git services have to extend those interfaces.
 
+**Naming rule**:
+```
+<GitServiceName><Entity>Api
+Example: GitHubProjectApi
+```
+
+
 # Notification
 
 # User Interface
