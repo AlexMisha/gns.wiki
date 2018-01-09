@@ -80,14 +80,13 @@ Minimal interface for each repository should extend follows interface: <br /> <b
 
 Use [Dagger 2](https://github.com/google/dagger) for repository injection
 
-# Authentication
-
 # Communicating with git services
 
 Three interfaces without any concretization:
 * ProjectApi
 * BranchApi
 * CommitApi
+* AuthApi
 
 Api of concrete git services have to extend those interfaces.
 
@@ -98,7 +97,6 @@ Example: GitHubProjectApi
 ```
 
 Dagger for dependency injection.
-
 
 # Notification
 
