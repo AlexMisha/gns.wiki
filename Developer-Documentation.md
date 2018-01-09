@@ -97,6 +97,8 @@ Api of concrete git services have to extend those interfaces.
 Example: GitHubProjectApi
 ```
 
+Dagger for dependency injection.
+
 
 # Notification
 
