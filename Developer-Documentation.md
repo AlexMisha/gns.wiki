@@ -73,3 +73,9 @@ ORM-framework for working with [SQLite](https://www.sqlite.org/) - [Room](https:
 # Notification
 
 # User Interface
+
+Screens schema
+
+[[/images/project-structure/Screens.png]]
+
+Use MVVM pattern for ui-development
