@@ -46,8 +46,8 @@ General rule - writing **testable** code.
 
 `bug|task/issue{ticket num} -> bug|task/issue{parent ticket num}` <br />
 `bug|task/issue{parent ticket num} -> testing` <br />
-`master -> testing` <br />
-`testing -> release-{major}.{minor}.{patch}[-{pre-release}]` <br />
+`testing -> master` <br />
+`master -> release-{major}.{minor}.{patch}[-{pre-release}]` <br />
 where `pre-release` is: `alpha|beta|rc-{version num}`. Version num format: `##` <br />
 
 ### Versioning
