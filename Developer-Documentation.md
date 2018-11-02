@@ -37,7 +37,7 @@ General rule - writing **testable** code.
 ### Branches organization
 
 `master` - stable branch production <br />
-`testing` - branch to prepare release candidate <br />
+`testing` - branch to merge with master after testing <br />
 `bug/issue{ticket num}` - fixing bug branch <br />
 `task/issue{ticket num}` - developing specified task <br />
 `release-{release version}` - release branch
