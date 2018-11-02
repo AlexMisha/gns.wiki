@@ -36,22 +36,31 @@ General rule - writing **testable** code.
 
 ### Branches organization
 
-**master** - stable branch production <br />
-**testing** - branch for merge with master after testing unstable branch <br />
-**bug/issue{ticket num}** - fixing bug branch <br />
-**task/issue{ticket num}** - developing specified task <br />
-**release-{release version}** - release branch
+`master` - stable branch production <br />
+`testing` - branch to prepare release candidate <br />
+`bug/issue{ticket num}` - fixing bug branch <br />
+`task/issue{ticket num}` - developing specified task <br />
+`release-{release version}` - release branch
 
 ### Merge rules
 
-**bug|task/issue{ticket num}** -> **bug|task/issue{parent ticket num}** <br />
-**bug|task/issue{parent ticket num}** -> **testing** <br />
-**testing** -> **master** <br />
-**master** -> **release**
+`bug|task/issue{ticket num} -> bug|task/issue{parent ticket num}` <br />
+`bug|task/issue{parent ticket num} -> testing` <br />
+`master -> testing` <br />
+`testing -> release-{major}.{minor}.{patch}[-{pre-release}]` <br />
+where `pre-release` is: `alpha|beta|rc-{version num}`. Version num format: `##` <br />
+
+### Versioning
+
+Using [semantic versioning](https://semver.org/) <br />
+
+Start version: `0.0.0-alpha01` <br />
+Only `major` and `minor` updates affects `versionCode` <br />
+Update version occurs in `master branch` only <br />
 
 ### Commit signature
 
-bug|task{ticket num}: {description or link to comment in ticket}
+`bug|task{ticket num}: {description or link to comment in ticket}`
 
 # General architecture
 
